@@ -1,0 +1,9 @@
+</> Plain text 
+Flask=3.1.0
+Add requirements file
+application/
+application/
+   ├── README.md
+   ├── app.py
+   └── requirements.txt
+
