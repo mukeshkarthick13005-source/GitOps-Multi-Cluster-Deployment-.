@@ -16,6 +16,6 @@ spec:
     spec:
       containers:
         - name: gitops-demo
-          image: YOUR_DOCKERHUB_USERNAME/gitops-demo:1.0
+          image: mukesh130625/gitops-demo:1.0
           ports:
             - containerPort: 5000
